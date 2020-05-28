@@ -5,6 +5,7 @@ Oredayoは、Waidayo(nmchan作)から送信される[VMCProcotol](https://sh-aki
 # [☆ダウンロード(github)](https://github.com/gpsnmeajp/Oredayo/releases)
 # [☆ダウンロード(booth)](https://sabowl.booth.pm/items/2109251)
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/ore2.png?raw=true" width="300px"></img>
+<img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/ore3.png?raw=true" width="300px"></img>
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/vmpc_logo_128x128.png?raw=true"></img>
 # [お問合せ先(Discordサーバー)](https://discord.gg/nGapSR7)
 ## twitterでのサポートは行っておりません

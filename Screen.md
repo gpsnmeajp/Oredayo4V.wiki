@@ -14,7 +14,8 @@ VRMを読み込みます。
 ### 背景の位置の設定
 背景の位置を調整できます。
 ### 通信情報
-通信状態を確認できます。
+通信状態を確認できます。  
+
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen1.png?raw=true" height=500px></img>
 
 ## 詳細設定画面
@@ -24,7 +25,6 @@ VRMを読み込みます。
 + Bone Filter: ボーンの動きにフィルタを掛けます。主に首の動きがなめらかになります。
 + BlendShape Filter: BlendShape(表情やまぶたなど)にフィルタを掛けます。顔がプルプルしにくくなります。
 + フィルタ値: 1.0に近いほど強く、0に近いほど弱くなります。1にすると動かなくなるので注意です。0.50～0.99とかがおすすめです。
-<img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen2.png?raw=true" height=500px></img>
 
 ### Window
 + 最前面: 他のウィンドウより常に前に出ようとします。
@@ -47,6 +47,8 @@ VRMを読み込みます。
 信頼できる機器と、信頼できる人物の間で利用してください。  
 データは暗号化され、十分な長さの暗号化パスワードを入力しないと有効にできません。  
 
+<img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen2.png?raw=true" height=500px></img>
+
 ## 色設定1
 ### 背景色
 背景色を設定します。  
@@ -55,6 +57,7 @@ VRMを読み込みます。
 ### ライト色
 背景色を設定します。  
 ゲーミングモードを有効にすると、色が自動で変化します。  
+
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen3.png?raw=true" height=500px></img>
 
 ## 色設定2
@@ -62,8 +65,10 @@ VRMを読み込みます。
 ライト色と環境光の合成になっています。  
 環境光を黒にすると真っ暗な環境になります。そこでライトを黒にするとシルエットしかなくなります。
 ゲーミングモードを有効にすると、色が自動で変化します。  
+
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen4.png?raw=true" height=500px></img>
 
 ## 画質設定
 高度な画質設定です。調整すると色々な画質にすることができます。  
+
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen5.png?raw=true" height=500px></img>

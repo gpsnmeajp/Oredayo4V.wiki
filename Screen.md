@@ -72,3 +72,5 @@ VRMを読み込みます。
 高度な画質設定です。調整すると色々な画質にすることができます。  
 
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/screen5.png?raw=true" height=500px></img>
+
+# [◀戻る](https://github.com/gpsnmeajp/Oredayo/wiki/)

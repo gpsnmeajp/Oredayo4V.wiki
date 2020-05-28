@@ -1,6 +1,7 @@
 # Oredayo Wikiへようこそ！
 Oredayoは、Waidayo(nmchan作)から送信される[VMCProcotol](https://sh-akira.github.io/VirtualMotionCaptureProtocol/)モーションデータを、PC上で強力に表示する非公式クライアントです。[VMCProcotol](https://sh-akira.github.io/VirtualMotionCaptureProtocol/)に対応しているため、バーチャルモーションキャプチャーなど、他の送信ソフトの情報を受け取ることもできます。  
 # [★使い方](HowToUse)
+# [★画面説明](Screen)
 # [☆ダウンロード](https://github.com/gpsnmeajp/Oredayo/releases)
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/ore2.png?raw=true" width="300px"></img>
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/vmpc_logo_128x128.png?raw=true"></img>

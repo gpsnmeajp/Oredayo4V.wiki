@@ -9,5 +9,8 @@ Oredayoは、Waidayo(nmchan作)から送信される[VMCProcotol](https://sh-aki
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/vmpc_logo_128x128.png?raw=true"></img>
 # [お問合せ先(Discordサーバー)](https://discord.gg/nGapSR7)
 ## twitterでのサポートは行っておりません
+# [☆Unity + EVMC4Uで撮影ツールを自作しちゃいましょう！](https://github.com/gpsnmeajp/EasyVirtualMotionCaptureForUnity)
+本ソフトで満足できなくなったらぜひ、Unityを使ってみてください。  
+※本ツールもEVMC4Uを内蔵しており、Unityで作成されています。
 # [Waidayo wiki](https://github.com/nmchan/waidayo/wiki)
 # [◀戻る](https://github.com/gpsnmeajp/Oredayo)

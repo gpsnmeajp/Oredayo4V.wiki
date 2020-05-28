@@ -43,3 +43,5 @@ Waidayo for PCをご利用の方(Cドライブ直下にdefault.vrmを置いて�
 **Waidayo側のIPアドレス・ポート番号があっているか確認してください。**  
 **ファイアーウォールの設定があれば許可するか無効にしてください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG2.png?raw=true"></img>
+
+# [◀戻る](https://github.com/gpsnmeajp/Oredayo/wiki/)

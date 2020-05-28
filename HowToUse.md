@@ -15,7 +15,7 @@
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/exe.png?raw=true"></img>
   
 **解像度はお好きに設定してください。重い場合は、Graphics qualityをLowなどにしてください。**  
-**『☑Windowed』にチェックを入れ、『Play!』をクリックで起動します。**
+**『☑Windowed』にチェックを入れ、『Play!』をクリックで起動します。**  
 ※ファイアーウォール警告が出た場合は、許可するか、無効にしてください。  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/reso.png?raw=true"></img>
 

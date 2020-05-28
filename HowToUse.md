@@ -1,7 +1,8 @@
 # Oredayoの使い方
 ## 基本的な使い方
 ## ▶0.Waidayoの設定をします
-**WaidayoにVRMファイルを転送して置いてください**  
+**iTunesでWaidayoにVRMファイルを転送して置いてください**  
+※[転送の仕方についてはこちらを参照してください](https://support.apple.com/ja-jp/HT201301)  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/wai1.png?raw=true"></img>  
 **PCのプライベートIPアドレスを調べ、入力してください。**  
 **ポート番号は39009にしてください。**  

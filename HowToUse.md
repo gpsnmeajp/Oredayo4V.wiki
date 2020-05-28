@@ -31,7 +31,7 @@ Waidayo for PCをご利用の方(Cドライブ直下にdefault.vrmを置いて�
 **Oredayo.exeを起動してください。動いているのにこうなる場合は、再起動してください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG1.png?raw=true"></img>
 
-### ▷EVMC4U通信状態がNGになる
+### ▷EVMC4U受信状態がNGになる
 **Waidayo側のIPアドレス・ポート番号があっているか確認してください。**  
 **ファイアーウォールの設定があれば許可するか無効にしてください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG2.png?raw=true"></img>

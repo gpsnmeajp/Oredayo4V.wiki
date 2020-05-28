@@ -12,12 +12,17 @@
 ## ▶1.ダウンロードして解凍します
 ## ▶2. 起動します
 ### [以下2つのEXEファイルを**両方とも起動してください**](#)
-※ファイアーウォール警告が出た場合は、許可するか、無効にしてください。  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/exe.png?raw=true"></img>
+  
+**解像度はお好きに設定してください。重い場合は、Graphics qualityをLowなどにしてください。**  
+**『☑Windowed』にチェックを入れ、『Play!』をクリックで起動します。**
+※ファイアーウォール警告が出た場合は、許可するか、無効にしてください。  
+<img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/reso.png?raw=true"></img>
+
 
 ## ▶3. VRMファイルを読み込みます
 ### **VRM読み込み**の**参照**ボタンをクリックして、読み込んでください。
-Waidayo for PCをご利用の方(Cドライブ直下にdefault.vrmを置いている方)は、自動で読み込まれます。
+Waidayo for PCをご利用の方(Cドライブ直下にdefault.vrmを置いている方)は、自動で読み込まれます。  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/startup.png?raw=true"></img>
 
 ## ▶4. ライセンスに同意できる場合は、Loadをクリックすると読み込まれます。

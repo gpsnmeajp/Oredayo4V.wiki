@@ -3,7 +3,8 @@
 ## ▶0.Waidayoの設定をします
 **WaidayoにVRMファイルを転送して置いてください**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/wai1.png?raw=true"></img>  
-**PCのプライベートIPアドレスを調べ、入力してください。ポート番号は39009にしてください。**  
+**PCのプライベートIPアドレスを調べ、入力してください。**  
+**ポート番号は39009にしてください。**  
 ※[IPアドレスの調べ方はこちらを参照してください](https://laboradian.com/find-ip-on-windows10/)  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/wai3.png?raw=true"></img>  
 

@@ -9,7 +9,9 @@
 ※[IPアドレスの調べ方はこちらを参照してください](https://laboradian.com/find-ip-on-windows10/)  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/wai3.png?raw=true"></img>  
 
-## ▶1.ダウンロードして解凍します
+## ▶1.ダウンロードして展開(解凍)します
+※[ZIPファイルの展開についてはこちらをご参照ください](https://kb.seeck.jp/archives/13205)
+
 ## ▶2. 起動します
 ### [以下2つのEXEファイルを**両方とも起動してください**](#)
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/exe.png?raw=true"></img>

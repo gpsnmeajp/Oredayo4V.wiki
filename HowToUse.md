@@ -1,4 +1,7 @@
 # Oredayoの使い方
+## ここに記載されている使い方は、公開予定の新バージョンのものです。
+## [旧バージョンの使い方はこちら](https://github.com/gpsnmeajp/Oredayo4V/wiki/HowToUse/30ecb3bbd56f3a2209844534737bdadcdf8bf0ef)
+
 ## 基本的な使い方
 ## ▶1.ダウンロードして展開(解凍)します
 ※[ZIPファイルの展開についてはこちらをご参照ください](https://kb.seeck.jp/archives/13205)

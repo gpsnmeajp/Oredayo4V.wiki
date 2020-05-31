@@ -1,6 +1,4 @@
 # Oredayoの使い方
-## ここに記載されている使い方は、公開予定の新バージョンのものです。
-## [旧バージョンの使い方はこちら](https://github.com/gpsnmeajp/Oredayo4V/wiki/HowToUse/30ecb3bbd56f3a2209844534737bdadcdf8bf0ef)
 
 ## 基本的な使い方
 ## ▶1.ダウンロードして展開(解凍)します
@@ -27,5 +25,9 @@
 **Waidayo側のIPアドレス・ポート番号があっているか確認してください。**  
 **ファイアーウォールの設定があれば許可するか無効にしてください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG2.png?raw=true"></img>
+
+### ▷重い
+起動する際に、Shiftキーを押しながら起動してください。  
+画質設定画面が現れるのでLowなどに設定してみてください。
 
 # [◀戻る](https://github.com/gpsnmeajp/Oredayo/wiki/)

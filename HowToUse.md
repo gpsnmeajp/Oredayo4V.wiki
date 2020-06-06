@@ -26,8 +26,12 @@
 **ファイアーウォールの設定があれば許可するか無効にしてください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG2.png?raw=true"></img>
 
-### ▷重い
-起動する際に、Shiftキーを押しながら起動してください。  
-画質設定画面が現れるのでLowなどに設定してみてください。
+### ▷重い・遅れる
+標準では最高画質向け設定になっています。  
+起動する際に、Shiftキーを押しながら起動することで画質設定画面が現れるのでLowなどに設定してみてください。  
+  
+なお、全く期待してなかったんですが、ポータブック(Atom x7-Z8700)でも動きました。  
+初期設定だと重すぎて動きがどんどん遅れていくんですが、Shift押しながら起動して、画質設定をVery Lowにすれば問題なく動作。  
+PostProcessingは色々掛けるとキツイですが、Bloomくらいなら耐えられるようです  
 
 # [◀戻る](https://github.com/gpsnmeajp/Oredayo/wiki/)

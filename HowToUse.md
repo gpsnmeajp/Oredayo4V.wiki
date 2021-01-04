@@ -15,14 +15,14 @@
 
 ## うまく動かないときは？
 ### ▷眼が吹っ飛ぶ・真っ白になる
-**Waidayo側のVRMモデルを同じものにしてください。**
+**waidayo側のVRMモデルを同じものにしてください。**
 
 ### ▷UI通信状態がNGになる
 **Oredayo.exeを起動してください。動いているのにこうなる場合は、再起動してください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG1.png?raw=true"></img>
 
 ### ▷EVMC4U受信状態がNGになる
-**Waidayo側のIPアドレス・ポート番号があっているか確認してください。**  
+**waidayo側のIPアドレス・ポート番号があっているか確認してください。**  
 **ファイアーウォールの設定があれば許可するか無効にしてください。**  
 <img src="https://github.com/gpsnmeajp/Oredayo/blob/wiki_img/wiki_img/NG2.png?raw=true"></img>
 

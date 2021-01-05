@@ -1,5 +1,8 @@
 # Oredayo Wikiへようこそ！
 Oredayoは、waidayo(nmchan作)から送信される[VMCProcotol](https://sh-akira.github.io/VirtualMotionCaptureProtocol/)モーションデータを、PC上で強力に表示する非公式クライアントです。[VMCProcotol](https://sh-akira.github.io/VirtualMotionCaptureProtocol/)に対応しているため、バーチャルモーションキャプチャーなど、他の送信ソフトの情報を受け取ることもできます。  
+  
+**※仮想Webカメラのインストールに失敗する場合、Oredayo4VをCドライブに配置してください。**  
+
 # [★使い方](HowToUse)
 # [★画面説明](Screen)
 # [★youtube説明書(プレイリスト)](https://www.youtube.com/watch?v=2iCsYViMvu8&list=PLitha7cR41RbkdbdJNemg9ZVfUJd_li4F)
